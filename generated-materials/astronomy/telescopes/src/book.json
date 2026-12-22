@@ -1,0 +1,7 @@
+{
+ "title": "Catching Light",
+ "subtitle": "How telescopes work, from a single lens to an instrument the size of the Earth",
+ "blurb": "This booklet starts with a child’s question, why bigger telescopes see better, and ends with you reconstructing the image of a black hole from real data. It assumes school algebra and explains everything else as it comes. Along the way: {figs} figures, {wid} of them interactive, {code} short programs you can run, and {cards} recall cards so that it sticks.",
+ "search": "An illustrated, interactive booklet that teaches how astronomical telescopes work, from beginner to expert: optics, diffraction, atmosphere, adaptive optics, detectors, spectroscopy, radio and X-ray telescopes, interferometry and coronagraphs. Readers drag sliders in live simulations, read short Python programs and review recall cards. Similar to an explorable explanation or online textbook.",
+ "cover_alt": "A star imaged through a mirror made of eighteen hexagons: a bright core with six broad and two thin rainbow-speckled spikes on black"
+}

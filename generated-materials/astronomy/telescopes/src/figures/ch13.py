@@ -1,0 +1,13 @@
+from _c import *
+from scipy.special import j0
+r = np.load(f"{SRC}/data/eht_result.npz"); uv = r["uv"] / 1e9; q = np.hypot(*uv.T); UAS = np.pi / 180 / 3600e6
+f = fig(6.5, 2.75); ax = f.add_axes([.06, .17, .36, .75]); ax.plot(*np.r_[uv, -uv].T, ".", color=BLUE, ms=3.5); ax.set_aspect("equal"); ax.set_xlim(9, -9); ax.set_ylim(-9, 9); ax.set_title("Fourier samples (billions of λ)"); ax.set_xticks([-8, -4, 0, 4, 8]); ax.set_yticks([-8, -4, 0, 4, 8]); [ax.add_patch(plt.Circle((0, 0), k, fill=False, ec=GRID, lw=1)) for k in (206265 / 25e-6 / 1e9, 206265 / 50e-6 / 1e9)]; label(ax, 0, 8.35, "25 µas", ha="center", fontsize=7.5, color=MUTE, va="bottom"); label(ax, 0, 4.2, "50 µas", ha="center", fontsize=7.5, color=MUTE, va="bottom")
+ax = f.add_axes([.53, .17, .46, .75]); ax.errorbar(q, r["amp"], np.minimum(r["sig"], r["amp"] * .8), fmt="o", ms=3, color=BLUE, elinewidth=.6, ecolor=GRID, mec=PAPER, mew=.3); b = np.linspace(.01, 8.6, 500) * 1e9; ax.set_yscale("log")
+for d, w, c in ((42, 15, RED),): V = .6 * np.abs(j0(np.pi * d * UAS * b)) * np.exp(-(np.pi * w * UAS * b)**2 / 4 / np.log(2)); ax.plot(b / 1e9, V, color=c, lw=1.5)
+ax.set_ylim(3e-3, 1); ax.set_yticks([.01, .1, 1], ["0.01", "0.1", "1"]); ax.set_xlim(0, 8.8); ax.set_xlabel("baseline (billions of λ)"); ax.set_title("Visibility amplitude (Jy)"); label(ax, 4.0, .45, "a ring 42 µas wide", ha="left"); arrow(ax, (5.2, .42), (5.6, .15)); save(f, "ehtdata")
+f = fig(6.5, 2.35)
+for i, (t, k) in enumerate([("Reconstruction", "im50"), ("Raw pixels", "sharp50"), ("Looser prior: a ghost ring", "im66")]):
+    im = r[k]; ax = bare(f.add_axes([i * .336, 0, .328, .9]), t); from scipy.ndimage import zoom; ax.imshow(zoom(im, 6, order=1) if k != "sharp50" else im, cmap=glow, vmin=0, extent=[60, -60, -60, 60]); ax.plot([-20, -45][::1] if 0 else [-15, -55], [-52, -52], color="#ffffff", lw=2); ax.text(-35, -49, "40 µas", color="#ffffff", ha="center", va="bottom", fontsize=8)
+save(f, "ehtimage")
+f = fig(6.5, 2.3); d = r["amp"]; ax = f.add_axes([.07, .2, .4, .7]); ax.loglog(d, r["V50"], "o", ms=3.4, color=BLUE, mec=PAPER, mew=.3); ax.plot([1e-3, 1], [1e-3, 1], color=MUTE, lw=1); ax.set_xlim(8e-3, .6); ax.set_ylim(8e-3, .6); ax.set_xticks([.01, .1], ["0.01", "0.1"]); ax.set_yticks([.01, .1], ["0.01", "0.1"]); ax.set_xlabel("measured amplitude (Jy)"); ax.set_title("From the image (Jy)")
+ax = f.add_axes([.58, .2, .4, .7]); g = np.degrees; ax.errorbar(g(r["cp"]), g(r["W50"]), None, g(r["scp"]), fmt="o", ms=3.4, color=TEAL, elinewidth=.6, ecolor=GRID, mec=PAPER, mew=.3); ax.plot([-180, 180], [-180, 180], color=MUTE, lw=1); ax.set_xticks([-180, -90, 0, 90, 180]); ax.set_yticks([-180, 0, 180]); ax.set_xlabel("measured closure phase (degrees)"); ax.set_title("From the image (degrees)"); save(f, "ehtfit")
