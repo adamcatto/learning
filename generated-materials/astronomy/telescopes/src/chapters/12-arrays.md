@@ -38,6 +38,13 @@ Different shapes leave different signatures, and with practice you can read them
 
 {{fig signatures wide | Fringe strength against baseline for four sources. A disc has a first zero at 1.22. Two stars go all the way back up. A ring has high side bumps. A soft blob fades and never returns. Remember the ring: you will meet it in the next chapter.}}
 
+::: cards
+Q: What single quantity does one pair of telescopes measure at one moment?
+A: One complex value (size and phase) of the Fourier transform of the sky's brightness, at (u,v) = baseline/λ.
+Q: What does it mean if fringes vanish as the baseline grows?
+A: The source is resolved: it is about as wide as the fringe spacing λ/B.
+:::
+
 ## Many telescopes, and a turning Earth
 
 With $N$ telescopes there are $N(N-1)/2$ pairs. The 27 dishes of the Very Large Array make 351 pairs, so 351 ripples, at every instant. And the Earth turns. Seen from the source, the array rotates and stretches, and each pair sweeps out an arc in the $(u,v)$ plane. Martin Ryle called it Earth-rotation synthesis, and it won him a Nobel Prize.
@@ -60,6 +67,17 @@ The gaps cannot be filled by the data. The sky could hold any ripple there, and 
 {{code clean.py | An interferometer, from antennas to a clean image}}
 
 It is greedy, simple and hard to beat. Under other names (matching pursuit, sparse recovery), it became a branch of mathematics decades later. Its rival is to write down the assumption openly, as smoothness or non-negativity, and solve one large optimisation. The next chapter does so.
+
+::: cards
+Q: How does the Earth's rotation help an interferometer?
+A: It turns and foreshortens each baseline as seen from the source, so each pair sweeps an arc of (u,v) points.
+Q: What are the dirty image and the dirty beam?
+A: The dirty image is the inverse transform of the measured samples with zeros in the gaps. It equals the sky convolved with the dirty beam, the transform of the sampling pattern.
+Q: What does CLEAN assume, and what does it do?
+A: That the sky is a collection of points. It repeatedly finds the peak and subtracts a scaled beam there.
+Q: Why does an interferometer miss smooth, extended emission?
+A: That is made of coarse ripples, which only short baselines measure.
+:::
 
 ## Beating the atmosphere with triangles
 
@@ -84,20 +102,8 @@ Even so, the four 8 m telescopes of the VLT are combined this way. The GRAVITY i
 An array has the *sharpness* of its longest baseline, but only the *light* of its actual mirrors. It is a sparse giant, and it cannot see faint, smooth, extended things at all, because it has no short baselines to measure coarse ripples. Every array is a choice of what not to see.
 
 ::: cards
-Q: What single quantity does one pair of telescopes measure at one moment?
-A: One complex value (size and phase) of the Fourier transform of the sky's brightness, at (u,v) = baseline/λ.
-Q: What does it mean if fringes vanish as the baseline grows?
-A: The source is resolved: it is about as wide as the fringe spacing λ/B.
-Q: How does the Earth's rotation help an interferometer?
-A: It turns and foreshortens each baseline as seen from the source, so each pair sweeps an arc of (u,v) points.
-Q: What are the dirty image and the dirty beam?
-A: The dirty image is the inverse transform of the measured samples with zeros in the gaps. It equals the sky convolved with the dirty beam, the transform of the sampling pattern.
-Q: What does CLEAN assume, and what does it do?
-A: That the sky is a collection of points. It repeatedly finds the peak and subtracts a scaled beam there.
 Q: Why is closure phase immune to the atmosphere?
 A: Errors belong to individual telescopes; round a triangle each appears once with + and once with −, and cancels.
-Q: Why does an interferometer miss smooth, extended emission?
-A: That is made of coarse ripples, which only short baselines measure.
 :::
 
 ::: problems

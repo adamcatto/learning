@@ -38,6 +38,15 @@ At a separation of 0.5σ, a sixth of Rayleigh's, the camera errs by 0.18 and the
 
 The lesson goes beyond two stars. **Ask what the photons know, then ask whether your instrument is listening.**
 
+::: cards
+Q: What is Rayleigh's curse?
+A: For a camera, the information per photon about the separation of two stars falls to zero as they get closer than the diffraction limit.
+Q: Is Rayleigh's curse fundamental?
+A: No. The quantum limit is constant with separation. Sorting light by spatial mode, instead of recording positions, can approach it.
+Q: What does Fisher information tell an instrument designer?
+A: The best precision that any analysis could reach with a given measurement, before taking any data.
+:::
+
 ## Design one yourself
 
 Let us design a telescope to answer one question: *is there oxygen in the air of an Earth-like planet around a Sun-like star?* Start from the question, and let each chapter fix one number.
@@ -98,12 +107,6 @@ The history of the subject gives one strong prediction. Galileo did not look for
 At the start we said that a telescope catches light and separates directions. You can now say it properly. It samples a wave from the sky, imperfectly and noisily, and everything after that is inference.
 
 ::: cards
-Q: What is Rayleigh's curse?
-A: For a camera, the information per photon about the separation of two stars falls to zero as they get closer than the diffraction limit.
-Q: Is Rayleigh's curse fundamental?
-A: No. The quantum limit is constant with separation. Sorting light by spatial mode, instead of recording positions, can approach it.
-Q: What does Fisher information tell an instrument designer?
-A: The best precision that any analysis could reach with a given measurement, before taking any data.
 Q: How do errors combine in an error budget, and what follows?
 A: As the root of the sum of squares, so effort belongs on the largest terms; shrinking small ones gains almost nothing.
 Q: Roughly how does the cost of a telescope scale with diameter?

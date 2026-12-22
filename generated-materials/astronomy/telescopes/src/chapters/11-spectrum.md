@@ -44,6 +44,15 @@ This **radiometer equation** is the $\sqrt N$ of {@ch:noise} in other clothes. W
 In 1964 Arno Penzias and Robert Wilson could not get rid of 3.5 K of excess noise in their horn antenna. They cooled things, checked the wiring and evicted two pigeons. The noise came from everywhere, day and night. It was the glow of the early universe, 13.8 billion years old and cooled by expansion to 2.7 K. A careful error budget had found the Big Bang.
 :::
 
+::: cards
+Q: Which two rules hold for telescopes at every wavelength?
+A: Images are about λ/D wide, and surfaces must be accurate to a small fraction (about λ/14 rms of wavefront).
+Q: What can radio astronomers record that optical astronomers normally cannot?
+A: The wave itself, with its phase, because the photons are so numerous and weak.
+Q: State the radiometer equation.
+A: ΔT = T_sys / √(Δν τ).
+:::
+
 ## Infrared: a telescope that glows
 
 Everything warm shines in the infrared. A telescope at room temperature, observing at 10 µm, is like a visible-light telescope made of light bulbs, used in daylight.
@@ -61,6 +70,13 @@ An X-ray that hits a mirror head-on goes straight in. But matter bends X-rays ve
 {{fig wolter wide | Left: Wolter's design. Rays graze a paraboloid, then a hyperboloid, and meet at a focus. Mirrors are nested like barrels to catch more light. Right: the reflectivity of gold collapses past a critical angle, sooner for harder X-rays.}}
 
 One grazing paraboloid has terrible coma. In 1952 Hans Wolter showed that a second bounce, from a hyperboloid, removes most of it, for the same reason that a Ritchey–Chrétien has two mirrors. The **Chandra** observatory uses four nested pairs, the largest 1.2 m across, polished so well that if a mirror were the size of Earth its highest hill would be 2 m tall. It resolves 0.5″, still the best ever in X-rays, after 27 years in orbit.^[Not its diffraction limit, which would be a thousandth of that. Surface quality limits it. At a 1 nm wavelength, even hills a few atoms high scatter light.]
+
+::: cards
+Q: Why must infrared telescopes be cold?
+A: Their own mirrors glow in the infrared and would outshine the sky beyond about 2 µm.
+Q: How do X-ray mirrors work, and why are they nested?
+A: X-rays reflect only at grazing angles, off a paraboloid then a hyperboloid. Each shell catches only a thin ring of light, so many are nested.
+:::
 
 ## Gamma rays: no mirror at all
 
@@ -81,16 +97,6 @@ Above about 100 keV no mirror works well. Two ideas replace it.
 The same logic, a large collecting area with a way of telling direction, has gone beyond light. IceCube watches a cubic kilometre of Antarctic ice for the Cherenkov flashes of neutrinos. LIGO's two pairs of 4 km arms are Michelson interferometers that feel space stretch by a thousandth of a proton's width. In August 2017 a pair of neutron stars collided, and was observed in gravitational waves and in light of nearly every band in {@fig:m51bands}.
 
 ::: cards
-Q: Which two rules hold for telescopes at every wavelength?
-A: Images are about λ/D wide, and surfaces must be accurate to a small fraction (about λ/14 rms of wavefront).
-Q: What can radio astronomers record that optical astronomers normally cannot?
-A: The wave itself, with its phase, because the photons are so numerous and weak.
-Q: State the radiometer equation.
-A: ΔT = T_sys / √(Δν τ).
-Q: Why must infrared telescopes be cold?
-A: Their own mirrors glow in the infrared and would outshine the sky beyond about 2 µm.
-Q: How do X-ray mirrors work, and why are they nested?
-A: X-rays reflect only at grazing angles, off a paraboloid then a hyperboloid. Each shell catches only a thin ring of light, so many are nested.
 Q: How does a coded mask make an image without optics?
 A: Each source casts a shifted shadow of a special hole pattern; correlating with the pattern recovers positions and brightnesses.
 Q: Why can a modest Cherenkov telescope have a collecting area of 50,000 m²?

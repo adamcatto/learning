@@ -42,6 +42,15 @@ The **gain** $g$ is about 0.3 to 0.5. Why not 1? Because the measurement is alre
 
 From 0.002 to 0.6: the star's peak gets 300 times brighter, with not a single extra photon collected.
 
+::: cards
+Q: What does a Shack–Hartmann sensor measure?
+A: The local slope of the wavefront at many places, from the shift of the star's image behind each small lens.
+Q: How do you find the matrix that connects a deformable mirror to the wavefront sensor?
+A: Poke each actuator in turn and record the slopes; these are its columns. Invert it by least squares, dropping the nearly invisible patterns.
+Q: Why is the loop gain less than 1?
+A: The measurement is late and noisy. Full correction of an out-of-date error overshoots and makes the loop unstable.
+:::
+
 ## What limits it
 
 Each imperfection leaves some wavefront variance. The variances add, and {@eq:strehl} turns the total into a Strehl ratio.
@@ -74,12 +83,6 @@ Adaptive optics concentrates light. For faint points against a bright sky the re
 :::
 
 ::: cards
-Q: What does a Shack–Hartmann sensor measure?
-A: The local slope of the wavefront at many places, from the shift of the star's image behind each small lens.
-Q: How do you find the matrix that connects a deformable mirror to the wavefront sensor?
-A: Poke each actuator in turn and record the slopes; these are its columns. Invert it by least squares, dropping the nearly invisible patterns.
-Q: Why is the loop gain less than 1?
-A: The measurement is late and noisy. Full correction of an out-of-date error overshoots and makes the loop unstable.
 Q: Name the four main error terms in adaptive optics.
 A: Fitting (actuator spacing), delay, angle to the guide star, and sensor noise.
 Q: What is a laser guide star and what can it not measure?

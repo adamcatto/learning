@@ -46,6 +46,15 @@ $$\text{sphere: blur} \approx \frac{1}{128F^3}\ \text{rad}, \qquad \text{parabol
 
 Fast mirrors give short, stiff, cheap telescopes and need far smaller domes. They also punish errors as $F^2$ or $F^3$. Telescope design lives in that tension.
 
+::: cards
+Q: Give three reasons why large telescopes use mirrors instead of lenses.
+A: No chromatic aberration; a mirror can be supported across its whole back while a lens is held only at the edge; only one surface must be perfect and light does not pass through the glass.
+Q: What are the conic constants of a sphere, a paraboloid and a hyperboloid?
+A: K = 0, K = −1, and K < −1.
+Q: What aberration remains in a paraboloid for stars off the axis, and how does it scale?
+A: Coma. The blur is proportional to field angle and to 1/F², where F is the focal ratio.
+:::
+
 ## Add a second mirror
 
 A single mirror puts its focus in the middle of the incoming light. The classic fixes are in {@fig:designs}.
@@ -69,6 +78,11 @@ Each mirror offers its conic constant and its curvature and position. Fixing the
 - Three mirrors: also cancel astigmatism, and with the right curvatures field curvature. This is the **anastigmat**, used by JWST and Rubin.
 
 Rubin needs it: its field is 3.5° across, more than forty times the Moon's area, at f/1.23.
+:::
+
+::: cards
+Q: What does a Ritchey–Chrétien telescope correct that a classical Cassegrain does not?
+A: Coma. Two hyperboloidal mirrors cancel both spherical aberration and coma.
 :::
 
 ## Making a mirror eight metres wide, or thirty-nine
@@ -96,18 +110,10 @@ for latitude $\phi$, azimuth $A$ and altitude $a$. The camera must turn to match
 In {@ch:planets} this nuisance becomes a tool: planets rotate with the sky while the telescope's own flaws stay still, so the rotation tells one from the other.
 
 ::: cards
-Q: Give three reasons why large telescopes use mirrors instead of lenses.
-A: No chromatic aberration; a mirror can be supported across its whole back while a lens is held only at the edge; only one surface must be perfect and light does not pass through the glass.
-Q: What are the conic constants of a sphere, a paraboloid and a hyperboloid?
-A: K = 0, K = −1, and K < −1.
-Q: What aberration remains in a paraboloid for stars off the axis, and how does it scale?
-A: Coma. The blur is proportional to field angle and to 1/F², where F is the focal ratio.
-Q: What does a Ritchey–Chrétien telescope correct that a classical Cassegrain does not?
-A: Coma. Two hyperboloidal mirrors cancel both spherical aberration and coma.
-Q: Why does an alt-azimuth telescope need a rotating camera?
-A: The sky turns about the target as the telescope tracks (field rotation), at a rate that becomes infinite at the zenith.
 Q: Name the three ways of making very large mirrors.
 A: Stiff honeycomb castings, thin menisci with active supports, and segments with edge sensors.
+Q: Why does an alt-azimuth telescope need a rotating camera?
+A: The sky turns about the target as the telescope tracks (field rotation), at a rate that becomes infinite at the zenith.
 :::
 
 ::: problems

@@ -34,6 +34,13 @@ Light and sharpness are separate gifts, and both come from size.
 A telescope does two things that matter. It **collects** light, in proportion to $D^2$. It **resolves** directions, to an angle proportional to $1/D$. Magnification is a detail, and any eyepiece can supply as much as you like.
 :::
 
+::: cards
+Q: What two things does a larger aperture improve, and how does each scale with diameter D?
+A: Light collected, as D². Resolution, with the smallest resolvable angle scaling as 1/D.
+Q: How many arcseconds are in one radian?
+A: 206,265.
+:::
+
 ## How bright is bright?
 
 Astronomers inherited a strange scale from antiquity: the brightest stars were "first magnitude", the faintest visible ones "sixth". So **smaller numbers are brighter**. The modern version makes it exact: a difference of 5 magnitudes is a factor of 100 in light.
@@ -58,19 +65,18 @@ The frequency cancelled: only the *fractional* width of the filter matters, 0.16
 
 Read the last line of the output. A faint galaxy sends the 39 m Extremely Large Telescope 26 photons a second, and sends your eye one photon every two weeks. That ratio, 31 million, is the whole argument for building the thing.
 
+::: cards
+Q: Star A is magnitude 10 and star B is magnitude 15. Which is brighter and by what factor?
+A: A, by a factor of 100. Smaller magnitudes are brighter, and 5 magnitudes is a factor of 100.
+Q: Roughly how many visible-band photons per second per square metre arrive from a magnitude-0 star?
+A: About 9 × 10⁹.
+:::
+
 ## Then why not just magnify?
 
 Magnifying spreads the light you have over a larger area. If the image contains no more detail, you get a bigger blur, and a dimmer one. A 60 mm toy telescope advertised at "600×" shows exactly that. The first question about any telescope is its diameter. The second is how well it uses it. The rest of this booklet is about the second.
 
 ::: cards
-Q: What two things does a larger aperture improve, and how does each scale with diameter D?
-A: Light collected, as D². Resolution, with the smallest resolvable angle scaling as 1/D.
-Q: How many arcseconds are in one radian?
-A: 206,265.
-Q: Star A is magnitude 10 and star B is magnitude 15. Which is brighter and by what factor?
-A: A, by a factor of 100. Smaller magnitudes are brighter, and 5 magnitudes is a factor of 100.
-Q: Roughly how many visible-band photons per second per square metre arrive from a magnitude-0 star?
-A: About 9 × 10⁹.
 Q: Why does extra magnification not reveal extra detail?
 A: It spreads the same light and the same blur over a larger area. Detail is fixed by the resolution, which is set by aperture (and the air).
 :::

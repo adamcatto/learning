@@ -22,7 +22,7 @@ School algebra, and some patience with symbols. Where calculus appears, read $\i
 - Pink boxes state an idea worth memorising.
 - Listings are complete Python programs. The output under each one is what the program really printed when the booklet was built. They need `numpy`, and a few need `scipy`. The files are in the `src/code` folder next to this booklet.
 - In the web edition many figures are live: move the sliders. In the printed edition the same figure shows several settings side by side.
-- Every chapter ends with **recall cards** and **problems**. The cards look trivial. They are not: trying to recall an answer, failing, and trying again a few days later is among the most reliable ways known to remember something. The web edition schedules them for you.
+- **Recall cards** interrupt the text soon after each idea, and **problems** end each chapter. In print, the cards wait at the end of the chapter. They look trivial. They are not: trying to recall an answer, failing, and trying again a few days later is among the most reliable ways known to remember something. The web edition schedules them for you.
 
 ## Units you will meet
 

@@ -115,23 +115,25 @@ def convert(c, pr):
             cp = "" if pr else '<button class="copy" type="button">Copy</button>'
             return hold(f'<div class="code" id="code-{f.stem}"><p class="ct"><b>Listing {n}.</b> {inl(p[1])} <span class="fn">{f}</span>{cp}</p><pre class="src"><code>{highlight(src)}</code></pre>{o}</div>')
         raise SystemExit(f"{c.id}: unknown tag {m[1][:40]}")
-    def cardbox(m):
+    seen, late = [0], []
+    def cardbox(m):                                 # web: in place; print: gathered before the problems
         qa = re.findall(r"Q: (.*?)\nA: (.*?)(?=\nQ: |\Z)", m[1].strip(), re.S); h = ""
-        for i, (q, a) in enumerate(qa):
-            k = f"{c.id}-{i+1}"; q, a = inl(q), inl(a)
+        for q, a in qa:
+            seen[0] += 1; k = f"{c.id}-{seen[0]}"; q, a = inl(q), inl(a)
             if not pr: cards.append(dict(id=k, ch=c.id, n=c.n, q=q, a=a))
             h += f'<li id="q-{k}">{q} <a class="x" href="#a-{k}">answer</a></li>' if pr else \
                  f'<div class="card" data-id="{k}"><p class="q">{q}</p><div class="a" hidden>{a}</div></div>'
             if pr: solutions.append(("card", c, f'<li id="a-{k}">{a}</li>'))
-        t = "Recall"
-        return hold(f'<section class="cards"><h3>{t}</h3><p class="hint">Answer from memory, then check.</p>' + (f"<ol>{h}</ol>" if pr else f'<div class="deck">{h}</div>') + "</section>")
+        if pr: late.append(h); return "\n"
+        return hold(f'<section class="cards"><h3>Recall</h3><p class="hint">Answer from memory, then check.</p><div class="deck">{h}</div></section>')
     def probs(m):
         ps = re.findall(r"P: (.*?)\nS: (.*?)(?=\nP: |\Z)", m[1].strip(), re.S); h = ""
         for i, (q, a) in enumerate(ps):
             k = f"{c.n}.{i+1}"; q = pandoc(re.sub(r"\{@([\w:.-]+)\}", xref(c, pr), q)); a = pandoc(re.sub(r"\{@([\w:.-]+)\}", xref(c, pr), a))
             h += f'<div class="prob" id="p-{c.id}-{i+1}"><b>{k}</b><div>{q}' + ("" if pr else f"<details><summary>Worked solution</summary>{a}</details>") + "</div></div>"
             if pr: solutions.append(("prob", c, f'<div class="prob"><b>{k}</b><div>{a}</div></div>'))
-        return hold(f'<section class="probs"><h3>Problems</h3>{h}</section>')
+        cs = f'<section class="cards"><h3>Recall</h3><p class="hint">Answer from memory, then check.</p><ol>{"".join(late)}</ol></section>' if late else ""
+        return hold(f'{cs}<section class="probs"><h3>Problems</h3>{h}</section>')
     s = re.sub(r"\n::: cards\n(.*?)\n:::(?=\n|$)", cardbox, s, flags=re.S)
     s = re.sub(r"\n::: problems\n(.*?)\n:::(?=\n|$)", probs, s, flags=re.S)
     s = re.sub(r"\{\{(.*?)\}\}", tag, s, flags=re.S)

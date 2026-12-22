@@ -40,6 +40,13 @@ That is a **parabola**. Spin it round its axis and you have a paraboloid, the sh
 
 A sphere is what you get when you grind two surfaces together at random, so it is the natural shape for glass workers. {@fig:fermat} shows its failure, called **spherical aberration**. Newton used a sphere in 1668 because he had no way to make a paraboloid. At his tiny size the difference hardly mattered.
 
+::: cards
+Q: State Fermat's principle as it applies to forming the image of a star.
+A: Every path from a flat incoming wave crest to the focus must take the same time, so the light arrives in step.
+Q: What mirror shape focuses light from a star on its axis to a perfect point, and what is its equation?
+A: A paraboloid, z = r²/4f.
+:::
+
 ## Angles become positions
 
 Now add a second star, slightly off to one side. Its crests arrive tilted, and they focus at a different spot. This is the one fact to remember about imaging: **a telescope turns direction into position**.
@@ -64,6 +71,13 @@ $$M = \frac{f_{\text{objective}}}{f_{\text{eyepiece}}}, \qquad d_{\text{exit}} =
 
 The **exit pupil** $d_{\text{exit}}$ is the width of the beam that leaves the eyepiece. If it is wider than your own pupil, about 7 mm in the dark, light is wasted. If it is thinner than about 0.5 mm, you have magnified past the detail available. So the useful range for a telescope of $D$ millimetres runs from about $M = D/7$ to $M = 2D$, whatever the box says.
 
+::: cards
+Q: Two stars are separated by angle θ. How far apart are their images at focal length f?
+A: s = f θ, with θ in radians.
+Q: What is the magnification of a telescope with objective focal length F₁ and eyepiece focal length F₂?
+A: F₁ / F₂.
+:::
+
 ## Focal ratio, and a limit you cannot beat
 
 The **focal ratio** is $F = f/D$, written "f/8" for $F = 8$. It is the slimness of the light cone. A point source delivers light in proportion to $D^2$, however long the focus. An *extended* source, such as the glowing sky or a nebula, is spread over an area proportional to $f^2$, so its light per pixel goes as $D^2/f^2 = 1/F^2$. That is why photographers call low-$F$ lenses "fast".
@@ -81,14 +95,6 @@ This is not an engineering limit. If optics could increase surface brightness, y
 Stars escape this limit because they are points: a telescope puts all the light from a larger area into the same tiny spot. So a larger telescope raises stars against the sky. This is why you can see stars in daylight through a telescope, and never a nebula.
 
 ::: cards
-Q: State Fermat's principle as it applies to forming the image of a star.
-A: Every path from a flat incoming wave crest to the focus must take the same time, so the light arrives in step.
-Q: What mirror shape focuses light from a star on its axis to a perfect point, and what is its equation?
-A: A paraboloid, z = r²/4f.
-Q: Two stars are separated by angle θ. How far apart are their images at focal length f?
-A: s = f θ, with θ in radians.
-Q: What is the magnification of a telescope with objective focal length F₁ and eyepiece focal length F₂?
-A: F₁ / F₂.
 Q: Why can no telescope make a nebula look brighter per unit area than the naked eye sees it?
 A: Étendue (area × solid angle) is conserved, so magnifying spreads the extra light over a proportionally larger apparent area.
 Q: Why do stars, unlike nebulae, get brighter relative to the sky in a larger telescope?

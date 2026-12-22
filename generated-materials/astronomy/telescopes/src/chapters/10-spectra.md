@@ -49,6 +49,15 @@ $$R = \frac{2\tan\theta\;d_c}{\theta_s\,D}.$$
 For fixed seeing, $d_c$ must grow in proportion to $D$. A 39 m telescope at $R=100{,}000$ with a 0.5″ slit and $\tan\theta=4$ needs a beam, and a grating, over a metre wide. The escapes are to slice the star's image into thin strips and lay them end to end, or to use adaptive optics to shrink $\theta_s$. At the diffraction limit $\theta_s = \lambda/D$, and $D$ drops out: $R = 2\tan\theta\,d_c/\lambda$, on a small bench.
 :::
 
+::: cards
+Q: State the grating equation.
+A: mλ = d (sin α + sin β). Neighbouring grooves differ in path by a whole number of wavelengths.
+Q: Define resolving power, and give the velocity resolution it implies.
+A: R = λ/Δλ, with velocity resolution c/R. R = 100,000 gives 3 km/s.
+Q: Why does a seeing-limited spectrograph have to grow with its telescope?
+A: The slit must match the star's image. Squeezing the beam from D to d_c magnifies that angle by D/d_c, so keeping R fixed needs d_c ∝ D.
+:::
+
 ## Many orders, many objects
 
 A square detector is a poor match for a long thin spectrum. An **echelle** grating works at a steep angle in high orders, $m\sim100$, so that many short pieces of spectrum land on top of each other. A second, weaker disperser at right angles separates them into a stack.
@@ -80,12 +89,6 @@ The sum in brackets is the **Fisher information** about $v$. It says how much th
 The scatter, 1.02 m/s, is close to the theoretical floor, 0.91. In real instruments the enemy is drift: a 0.01 °C change moves the spectrum more than a planet does. So the best spectrographs sit in vacuum tanks held steady to a thousandth of a degree, are fed by fibres and are calibrated by lasers locked to atomic clocks. They hold to about 0.3 m/s. The Sun's own boiling surface shifts its lines by more than the Earth does, and separating the two is the open problem.
 
 ::: cards
-Q: State the grating equation.
-A: mλ = d (sin α + sin β). Neighbouring grooves differ in path by a whole number of wavelengths.
-Q: Define resolving power, and give the velocity resolution it implies.
-A: R = λ/Δλ, with velocity resolution c/R. R = 100,000 gives 3 km/s.
-Q: Why does a seeing-limited spectrograph have to grow with its telescope?
-A: The slit must match the star's image. Squeezing the beam from D to d_c magnifies that angle by D/d_c, so keeping R fixed needs d_c ∝ D.
 Q: How can a shift of 1/1000 of a pixel be measured?
 A: By averaging over a great many photons on the steep sides of thousands of lines that all shift together.
 Q: How large is the velocity wobble that Jupiter and the Earth cause in the Sun?

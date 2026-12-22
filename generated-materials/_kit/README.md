@@ -42,7 +42,7 @@ Pandoc Markdown, with a few additions. A chapter starts with `id`, `n` (its numb
 | `{@fig:ID}` `{@eq:ID}` `{@ch:ID}` `{@code:NAME}` | a cross-reference; unknown ones stop the build |
 | `^[text]` | a side note |
 | `::: math Title` … `:::` | a derivation box; also `key`, `history`, `algo` |
-| `::: cards` with `Q:` and `A:` lines | recall cards |
+| `::: cards` with `Q:` and `A:` lines | recall cards; put several small blocks in a chapter, each after the idea it tests. The PDF gathers them at the chapter's end |
 | `::: problems` with `P:` and `S:` lines | problems with solutions |
 
 Inside captions write `\lvert` or `\mid` for a vertical bar.

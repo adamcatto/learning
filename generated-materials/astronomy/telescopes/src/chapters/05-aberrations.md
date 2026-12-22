@@ -48,6 +48,13 @@ $$\sigma^2 = a_2^2 + a_3^2 + a_4^2 + \dots$$
 They are also *balanced*. Look at spherical aberration: the $r^4$ is the flaw, and the $-6r^2$ is a dose of defocus that makes the best of it.
 :::
 
+::: cards
+Q: A bump of height h on a mirror causes what wavefront error?
+A: 2h, since light crosses it twice.
+Q: A star looks like a small comet everywhere in the field. What flaw is it, and what is the likely cause?
+A: Coma, from misaligned mirrors.
+:::
+
 ## How much does a flaw cost?
 
 The **Strehl ratio** $S$ is the peak brightness of the star divided by what it would be with no flaw. Perfect is 1. There is a remarkably simple estimate:
@@ -67,6 +74,13 @@ Square it: $S\approx 1-\sigma^2 \approx \e^{-\sigma^2}$. The exponential form is
 {{fig strehl wide | Left: the estimate against exact calculations for 130 random mirrors. Right: a star as the flaw grows, given as rms fractions of a wave. The scale is the same in each.}}
 
 At $\sigma = \lambda/14$ the Strehl ratio is 0.8. By **Maréchal's criterion** that counts as "diffraction-limited". For a mirror in green light it means a surface good to $550/14/2 = 20$ nm rms, about 100 atoms. For a radio dish at 21 cm it means 7 mm, which is why radio dishes can be made of chicken wire.
+
+::: cards
+Q: What is the Strehl ratio, and how do you estimate it?
+A: Peak brightness relative to a perfect telescope. S ≈ exp(−σ²), with σ the rms wavefront phase in radians.
+Q: What rms wavefront error counts as diffraction-limited (Maréchal)?
+A: λ/14, which gives a Strehl ratio of 0.8.
+:::
 
 ## The Hubble affair
 
@@ -113,14 +127,6 @@ The faulty null corrector was the most precise instrument in the building. The t
 :::
 
 ::: cards
-Q: A bump of height h on a mirror causes what wavefront error?
-A: 2h, since light crosses it twice.
-Q: What is the Strehl ratio, and how do you estimate it?
-A: Peak brightness relative to a perfect telescope. S ≈ exp(−σ²), with σ the rms wavefront phase in radians.
-Q: What rms wavefront error counts as diffraction-limited (Maréchal)?
-A: λ/14, which gives a Strehl ratio of 0.8.
-Q: A star looks like a small comet everywhere in the field. What flaw is it, and what is the likely cause?
-A: Coma, from misaligned mirrors.
 Q: Why can you not undo blur by simply dividing by the transfer function?
 A: It is near zero for fine detail, so division amplifies noise without limit.
 Q: How does phase retrieval find a wavefront when cameras record only brightness?

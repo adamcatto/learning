@@ -60,6 +60,19 @@ Three patterns in {@fig:aperture} are worth taking away:
 - **Straight edges make spikes.** The four spikes on stars in Hubble pictures come from the four thin vanes that hold its second mirror. JWST's six come from its hexagonal outline.
 - **Two holes make fringes**, the finer the further apart they are.
 
+::: cards
+Q: Why is the image of a star at least λ/D wide?
+A: At angle λ/D off centre, light from opposite edges of the aperture differs by a full wavelength in path, so contributions cancel. Closer in they do not.
+Q: For a perfect circular aperture: the width at half maximum, the radius of the first dark ring, and the light inside it?
+A: 1.03 λ/D, 1.22 λ/D, 84%.
+Q: What is the diffraction limit of a 1 m telescope in green light?
+A: About 0.12 arcseconds. It scales as 1/D and as λ.
+Q: How do you compute a telescope's point spread function from its aperture?
+A: Fourier transform the aperture function (including phase errors) and take the squared magnitude.
+Q: Why do bright stars in Hubble images have four spikes?
+A: Straight edges diffract light perpendicular to themselves. The four vanes holding the secondary mirror make four spikes.
+:::
+
 ## A test on a real star
 
 The claim is strong: a real telescope, one that cost ten billion dollars, takes a picture of a star, and the picture is the squared Fourier transform of a drawing of its mirror. So check it.
@@ -107,20 +120,10 @@ It also has a physical reading. A pair of points on the mirror separated by $\ma
 :::
 
 ::: cards
-Q: Why is the image of a star at least λ/D wide?
-A: At angle λ/D off centre, light from opposite edges of the aperture differs by a full wavelength in path, so contributions cancel. Closer in they do not.
-Q: For a perfect circular aperture: the width at half maximum, the radius of the first dark ring, and the light inside it?
-A: 1.03 λ/D, 1.22 λ/D, 84%.
-Q: What is the diffraction limit of a 1 m telescope in green light?
-A: About 0.12 arcseconds. It scales as 1/D and as λ.
-Q: How do you compute a telescope's point spread function from its aperture?
-A: Fourier transform the aperture function (including phase errors) and take the squared magnitude.
 Q: What does blurring do to a single ripple (one spatial frequency)?
 A: Only lowers its contrast (and may shift it); direction and fineness do not change.
 Q: What is the finest ripple that a telescope of diameter D can transmit?
 A: D/λ cycles per radian. Finer ones are absent from the image, not just faint.
-Q: Why do bright stars in Hubble images have four spikes?
-A: Straight edges diffract light perpendicular to themselves. The four vanes holding the secondary mirror make four spikes.
 :::
 
 ::: problems

@@ -54,6 +54,17 @@ From 8 m to 39 m the gain in time is a factor of 24 with blurred images and 560 
 
 Halving the seeing is worth the same as doubling the mirror. It is a great deal cheaper, and it is why site testing takes years.
 
+::: cards
+Q: If photon noise dominates, how does S/N depend on the number of photons N?
+A: S/N = √N.
+Q: Write the CCD equation in words.
+A: Signal divided by the root of the sum of variances: star photons, plus per pixel the sky photons, dark electrons and read noise squared.
+Q: How does exposure time scale with diameter for faint stars, in the seeing limit and at the diffraction limit?
+A: As D⁻² with fixed seeing, and D⁻⁴ at the diffraction limit.
+Q: An observation reaches S/N 5 in one hour. How long for S/N 20?
+A: 16 hours, if photon or sky noise dominates.
+:::
+
 ## Best use of the pixels
 
 How large a circle should you draw? A small one loses starlight, a large one collects sky. For a round bell-shaped star, the best radius is 0.67 times the full width at half maximum, as in the listing.
@@ -87,18 +98,10 @@ Before asking for telescope time, work out which noise dominates. Then you know 
 :::
 
 ::: cards
-Q: If photon noise dominates, how does S/N depend on the number of photons N?
-A: S/N = √N.
-Q: Write the CCD equation in words.
-A: Signal divided by the root of the sum of variances: star photons, plus per pixel the sky photons, dark electrons and read noise squared.
-Q: How does exposure time scale with diameter for faint stars, in the seeing limit and at the diffraction limit?
-A: As D⁻² with fixed seeing, and D⁻⁴ at the diffraction limit.
 Q: How well can you locate the centre of a star image of width w with signal-to-noise ratio q?
 A: About w / (2.355 q).
 Q: What does étendue measure for a survey telescope?
 A: Collecting area times field of view: how much sky it can cover to a given depth per unit of time.
-Q: An observation reaches S/N 5 in one hour. How long for S/N 20?
-A: 16 hours, if photon or sky noise dominates.
 :::
 
 ::: problems

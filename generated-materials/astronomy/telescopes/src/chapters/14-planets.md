@@ -48,6 +48,15 @@ Each exponential is a tilted plane wave, so each makes a copy of the star, at $\
 
 That is not a polishing requirement, since deformable mirrors can cancel static errors. It is a *stability* requirement: nothing may drift by that much between one correction and the next.
 
+::: cards
+Q: What is the contrast between Earth and the Sun in visible light, and their separation seen from 10 parsecs?
+A: About 10⁻¹⁰, at 0.1 arcseconds.
+Q: Describe the steps of a Lyot coronagraph.
+A: A mask at the focus blocks the star's core; the leftover starlight gathers at the rim of the next pupil image; a slightly undersized stop there removes it; then form the final image.
+Q: A wavefront ripple of amplitude a radians makes speckles of what brightness?
+A: (a/2)² of the star, on both sides of it.
+:::
+
 ## Telling planets from flaws
 
 If you cannot remove a speckle, find a way to recognise it.
@@ -69,12 +78,6 @@ If you cannot remove a speckle, find a way to recognise it.
 From the ground, extreme adaptive optics on 8 m telescopes reaches about $10^{-6}$, enough for young giant planets that still glow at 1,000 K. The four planets of HR 8799 have been watched moving on their orbits for more than fifteen years. NASA's Roman telescope, launched in August 2026, carries the first coronagraph in space with active mirrors, meant to show that $10^{-8}$ or better is possible. A telescope of 6 to 8 m designed for $10^{-10}$, the Habitable Worlds Observatory, is being studied for the 2040s. The next chapter designs it.
 
 ::: cards
-Q: What is the contrast between Earth and the Sun in visible light, and their separation seen from 10 parsecs?
-A: About 10⁻¹⁰, at 0.1 arcseconds.
-Q: Describe the steps of a Lyot coronagraph.
-A: A mask at the focus blocks the star's core; the leftover starlight gathers at the rim of the next pupil image; a slightly undersized stop there removes it; then form the final image.
-Q: A wavefront ripple of amplitude a radians makes speckles of what brightness?
-A: (a/2)² of the star, on both sides of it.
 Q: How does angular differential imaging separate planets from speckles?
 A: With the camera fixed to the telescope, the sky (and planet) rotates while speckles stay. Subtract the median, derotate and add.
 Q: Why must an Earth-imaging telescope be stable to picometres?

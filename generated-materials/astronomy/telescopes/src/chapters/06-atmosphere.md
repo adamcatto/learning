@@ -27,6 +27,15 @@ With $r_0 = 10$ cm at 500 nm that is 1.0″, whatever the size of the mirror.
 
 Newton understood it in 1704: telescopes "cannot be so formed as to take away that confusion of the Rays which arises from the Tremors of the Atmosphere", and the only remedy was "a most serene and quiet Air, such as may perhaps be found on the tops of the highest Mountains". Observatories have been moving uphill ever since.
 
+::: cards
+Q: What does the Fried parameter r₀ mean, and what is its typical value in green light?
+A: The width of a patch over which the wavefront is flat to about 1 radian rms. About 10–20 cm at a good site.
+Q: What is the seeing-limited image width?
+A: About 0.98 λ/r₀, independent of telescope diameter when D is much larger than r₀.
+Q: What is a speckle?
+A: One of many bright grains in a short exposure through turbulence. Each is about λ/D across, the telescope's true diffraction limit.
+:::
+
 ## The mathematics of tremors
 
 Wind stirs the air in large swirls. Large swirls break into smaller ones, and those into smaller still, until friction turns them to heat at a few millimetres. In 1941 Andrey Kolmogorov saw that between the largest and smallest scales nothing sets a preferred size, so the statistics must follow a power law, and units alone fix the power.
@@ -69,6 +78,13 @@ $$\theta_0 \approx 0.31\,\frac{r_0}{\bar h} \approx 1.3''.$$ {#eq:theta0}
 
 Size, time and angle: $r_0$, $\tau_0$ and $\theta_0$. Every method of beating the atmosphere is a negotiation with these three, and all three grow as $\lambda^{6/5}$.
 
+::: cards
+Q: How does r₀ depend on wavelength, and what follows for infrared observing?
+A: r₀ ∝ λ^(6/5). Patches are larger, change more slowly and span wider angles, so infrared is much easier to correct.
+Q: Name the three numbers that characterise turbulence for imaging, and typical green-light values.
+A: Patch size r₀ ≈ 10 cm, coherence time τ₀ ≈ 3 ms, isoplanatic angle θ₀ ≈ 1–2 arcseconds.
+:::
+
 ## Getting lucky
 
 One method needs only a fast camera. Expose for 10 ms, less than it takes the air to change much. By pure chance, the wavefront is sometimes nearly flat. Keep those frames, shift them so the brightest speckles line up, and add.
@@ -94,16 +110,6 @@ Air does more than blur.
 A great site is therefore high (less air and less water vapour), dry, dark, and in smooth airflow, such as an isolated peak near a cold ocean. Mauna Kea, the Chilean Andes and La Palma all qualify.
 
 ::: cards
-Q: What does the Fried parameter r₀ mean, and what is its typical value in green light?
-A: The width of a patch over which the wavefront is flat to about 1 radian rms. About 10–20 cm at a good site.
-Q: What is the seeing-limited image width?
-A: About 0.98 λ/r₀, independent of telescope diameter when D is much larger than r₀.
-Q: How does r₀ depend on wavelength, and what follows for infrared observing?
-A: r₀ ∝ λ^(6/5). Patches are larger, change more slowly and span wider angles, so infrared is much easier to correct.
-Q: What is a speckle?
-A: One of many bright grains in a short exposure through turbulence. Each is about λ/D across, the telescope's true diffraction limit.
-Q: Name the three numbers that characterise turbulence for imaging, and typical green-light values.
-A: Patch size r₀ ≈ 10 cm, coherence time τ₀ ≈ 3 ms, isoplanatic angle θ₀ ≈ 1–2 arcseconds.
 Q: Why does lucky imaging fail for an 8 m telescope?
 A: The chance of a flat wavefront falls as exp(−0.156 (D/r₀)²), which is hopeless when D/r₀ is large.
 :::

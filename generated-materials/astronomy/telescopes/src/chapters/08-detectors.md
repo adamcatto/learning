@@ -18,6 +18,13 @@ If that exceeds the gap, the photon is absorbed and frees one electron.^[Not two
 
 {{fig bandgap wide | The longest wavelength that each detector material can see. JWST's detectors are in green. A small gap has a price: heat frees electrons too, so infrared detectors must be cold. Those of MIRI run at 7 K.}}
 
+::: cards
+Q: Why can silicon not detect light beyond 1.1 µm?
+A: Such photons carry less than silicon's band gap of 1.12 eV, so they cannot free an electron and pass through.
+Q: Why must infrared detectors be cold?
+A: Their band gap is small, so heat frees electrons as easily as light does. The camera's own warmth would also shine on them.
+:::
+
 ## Buckets in a row
 
 The chip is divided into **pixels** by voltages that make small wells where electrons collect. When the exposure ends, a **charge-coupled device** (CCD) passes its charge from pixel to pixel, like a line of people with buckets, to one amplifier at the corner.
@@ -46,6 +53,13 @@ Take pairs of frames at several light levels and plot variance against mean. You
 :::
 
 {{fig ptc wide | Left: the noise of one pixel against its signal. Read noise dominates at the bottom, photons in the middle, pixel differences at the top. Right: the same star sampled by large, right-sized and small pixels.}}
+
+::: cards
+Q: Name the four noise sources in a detector pixel, and how each scales with signal S.
+A: Read noise (constant), dark current (its own square root), photon noise (√S), pixel differences (∝ S).
+Q: How do you measure the gain of a detector without seeing any electrons?
+A: Plot variance against mean for flat light. Photon statistics make the slope 1/gain.
+:::
 
 ## How large a pixel?
 
@@ -79,18 +93,10 @@ The scatter of the blank sky falls to the limit set by photons alone. That is th
 Some detectors avoid read noise altogether. **Electron-multiplying** CCDs turn each electron into hundreds before reading, so that single photons stand out. **Superconducting** detectors, colder than 0.1 K, sense the tiny warming or the broken electron pairs from each photon, and so record its arrival time and its colour as well. And at wavelengths beyond a fifth of a millimetre, photons are too feeble to free anything. There you measure warmth, with a **bolometer**, or treat light as a wave and amplify it, as radio does ({@ch:spectrum}).
 
 ::: cards
-Q: Why can silicon not detect light beyond 1.1 µm?
-A: Such photons carry less than silicon's band gap of 1.12 eV, so they cannot free an electron and pass through.
-Q: Why must infrared detectors be cold?
-A: Their band gap is small, so heat frees electrons as easily as light does. The camera's own warmth would also shine on them.
-Q: Name the four noise sources in a detector pixel, and how each scales with signal S.
-A: Read noise (constant), dark current (its own square root), photon noise (√S), pixel differences (∝ S).
-Q: How do you measure the gain of a detector without seeing any electrons?
-A: Plot variance against mean for flat light. Photon statistics make the slope 1/gain.
-Q: Write the calibration recipe in one line.
-A: (raw − bias − dark) / flat.
 Q: How many pixels should cover the width of a star?
 A: At least two (Nyquist), typically two to three.
+Q: Write the calibration recipe in one line.
+A: (raw − bias − dark) / flat.
 :::
 
 ::: problems
